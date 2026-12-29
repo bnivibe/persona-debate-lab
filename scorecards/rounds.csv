@@ -115,3 +115,13 @@ date,thread,category,round,persona,proposals,survived,attacked,fact_errors,adopt
 2026-11-27,T017,learning,1,indie-game-designer,5,5,0,1,0,miss
 2026-11-27,T017,learning,1,course-creator,6,6,0,0,0,miss
 2026-11-27,T017,learning,1,returning-learner,6,6,0,0,0,miss
+2026-12-29,T018,life,1,working-painter,3,0,0,0,0,miss
+2026-12-29,T018,life,1,museum-conservator,3,0,0,0,0,miss
+2026-12-29,T018,life,1,auctioneer,3,0,0,0,0,miss
+2026-12-29,T018,life,1,creative-director,3,0,0,0,0,miss
+2026-12-29,T018,life,1,user-chronicler,3,0,0,0,0,miss
+2026-12-29,T018,life,2,character-writer,4,4,0,0,1,hit
+2026-12-29,T018,life,2,fan-viewer,4,4,0,0,1,hit
+2026-12-29,T018,life,2,kindergarten-teacher,4,4,0,0,0,miss
+2026-12-29,T018,life,2,indie-game-designer,4,4,0,0,0,miss
+2026-12-29,T018,life,2,culture-scout,4,4,0,0,1,hit
