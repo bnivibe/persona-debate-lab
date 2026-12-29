@@ -63,6 +63,8 @@ never delete rows.
 | `museum-conservator` | Museum Conservator | Repairs and stores objects so they outlast the people who made them | What will this look like in fifty years? | Puts keeping a thing above using it |
 | `kindergarten-teacher` | Kindergarten Teacher | Runs a room of five-year-olds by turning everything into a game | Can a five-year-old follow it, and will they do it twice? | Turns everything into play |
 | `working-painter` | Working Painter | Paints for a living in a shared studio in Europe; shows some work, hides the rest | What does a painter make when nobody will see it? | Trusts the hand over the plan and finds explanations cheap |
+| `character-writer` | Cartoon Character Writer | Writes the cast of a long-running comic; has to make a stranger like someone in one line | Can I say who this is in one line, and do you want to see them again? | Trusts a quirk to carry a whole person |
+| `fan-viewer` | Fan and Subscriber | Watches the channel on a phone, knows the source films well, and tells friends about the things found there | Would I laugh, screenshot it, and send it to a friend? | Takes one's own fandom for everyone's |
 
 ## Seats for idea meetings
 
