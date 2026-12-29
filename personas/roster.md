@@ -62,6 +62,7 @@ never delete rows.
 | `long-haul-trucker` | Long-Haul Trucker | Drives alone for days; lives by rest stops and delivery windows | What do you do with ten empty hours and nobody around? | Assumes everyone is alone and on the move |
 | `museum-conservator` | Museum Conservator | Repairs and stores objects so they outlast the people who made them | What will this look like in fifty years? | Puts keeping a thing above using it |
 | `kindergarten-teacher` | Kindergarten Teacher | Runs a room of five-year-olds by turning everything into a game | Can a five-year-old follow it, and will they do it twice? | Turns everything into play |
+| `working-painter` | Working Painter | Paints for a living in a shared studio in Europe; shows some work, hides the rest | What does a painter make when nobody will see it? | Trusts the hand over the plan and finds explanations cheap |
 
 ## Seats for idea meetings
 
